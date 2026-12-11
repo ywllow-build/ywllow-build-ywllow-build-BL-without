@@ -1,0 +1,30 @@
+{
+  "projects": [
+    "Netpay"
+  ],
+  "tasks": {
+    "Create new bulk files": {
+      "extensions": [
+        ".xlsx",
+        ".xls",
+        ".txt",
+        ".csv"
+      ],
+      "kind": "create"
+    },
+    "Update file names / column data": {
+      "extensions": [
+        ".xlsx",
+        ".xls",
+        ".txt",
+        ".csv"
+      ],
+      "kind": "update"
+    }
+  },
+  "free_projects": {},
+  "shared_folder": {
+    "use": false,
+    "path": "\\\\fileserver\\Teams\\BulkFileGenerator"
+  }
+}
